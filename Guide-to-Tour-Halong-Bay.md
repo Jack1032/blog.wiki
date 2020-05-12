@@ -1,7 +1,7 @@
-Guide to Tour Halong Bay 
+
 Today I will be telling you about the experience I had traveling through Halong Bay, half on my own and half on a 1-day tour.
 
-Halong Bay or Dragon Bay in Spanish is currently one of the 7 natural wonders of the world, and World Heritage declared by UNESCO. It is located north of Vietnam, 170 km east of Hanoi (approximately 3 hours).
+Halong Bay or Dragon Bay in  one of the 7 natural wonders of the world, and World Heritage declared by UNESCO. It is located north of Vietnam, 170 km east of Hanoi (approximately 3 hours).
 Tours are usually hired from there, the capital of the north, which is packed with travel agencies that offer Vietnam full package private tours. Some charge more, others less, but they all offer you the same itinerary.
  
 Halong Bay Packages
@@ -56,7 +56,7 @@ For today I didn't have much left to do. I met more than I expected.
 Day 3: Other Activities In Cat Ba
 Northern Beaches
 In the morning I went to see some beaches that are north of the center of Cat Ba, going along the waterfront. They are beaches with some cabins if they want to stay. They are beautiful but not very big. They also have to be lucky with time.
-Another activity that can be done on the island, is to tour the extensive National Park located nearby. It can be by motorcycle or with a local agency. I didn't have time to do it, but other travelers told me that the views are great from above. They may even be lucky and find some exponent of the local fauna.
+Another activity that can be done on the island, is to tour the extensive National Park located nearby. It can be by motorcycle or with a local agency. I didn't have time to do it, but other travelers told me that the views are great from above. They may even be lucky and find some exponent of the local fauna.<a href="https://github.com/" rel="nofollow">California SEO Professionals</a>
 
 In the afternoon I had to leave for southern Vietnam, towards the city of Ninh Binh. I hired transportation to get out of Cat Ba. It included a bus to the port, a speed boat to the mainland, and another bus to reach the city. Everything lasted about 5 hours and cost 11 dollars.
 
